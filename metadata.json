@@ -1,0 +1,6 @@
+{
+  "name": "FixKarachi",
+  "description": "Karachiwala.pk inspired civic problem reporting & resolution tracking platform for Karachi citizens and authorities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

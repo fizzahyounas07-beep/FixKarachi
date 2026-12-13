@@ -1,0 +1,25 @@
+# Compiled output (rebuilt by the IDE or javac)
+bin/
+out/
+build/
+dist/
+*.class
+
+# NetBeans local settings
+nbproject/private/
+nbproject/Makefile-*.mk
+.nb-gradle/
+
+# Secrets and local config: never commit these
+.env
+.env.*
+*.secret
+*.local.properties
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.iml
+*.log
